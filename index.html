@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>twenty’s looks</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+    padding:0;
+      box-sizing:border-box;
+        font-family:'Poppins',sans-serif;
+        }
+
+        body{
+          background:#000;
+            color:#fff;
+            }
+
+            /* HEADER */
+            header{
+              display:flex;
+                justify-content:space-between;
+                  align-items:center;
+                    padding:20px;
+                      border-bottom:1px solid #222;
+                      }
+
+                      .logo{
+                        font-family:'Bebas Neue';
+                          font-size:32px;
+                            letter-spacing:2px;
+                              text-transform:lowercase;
+                              }
+
+                              nav a{
+                                color:white;
+                                  margin:0 10px;
+                                    text-decoration:none;
+                                      font-size:14px;
+                                      }
+
+                                      .cart{
+                                        font-size:20px;
+                                        }
+
+                                        /* HERO */
+                                        .hero{
+                                          height:80vh;
+                                            background:
+                                                linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+                                                    url("https://images.unsplash.com/photo-1520975867597-0f91a20c9a67") center/cover;
+                                                      display:flex;
+                                                        flex-direction:column;
+                                                          justify-content:center;
+                                                            padding:40px;
+                                                            }
+
+                                                            .hero h1{
+                                                              font-family:'Bebas Neue';
+                                                                font-size:56px;
+                                                                  max-width:520px;
+                                                                  }
+
+                                                                  .hero p{
+                                                                    margin-top:10px;
+                                                                      opacity:.8;
+                                                                      }
+
+                                                                      .hero .actions{
+                                                                        margin-top:20px;
+                                                                        }
+
+                                                                        /* BOTÕES */
+                                                                        button{
+                                                                          padding:12px 20px;
+                                                                            border:none;
+                                                                              cursor:pointer;
+                                                                                font-size:14px;
+                                                                                }
+
+                                                                                .btn-gold{
+                                                                                  background:#C9A24D;
+                                                                                    color:#000;
+                                                                                      font-weight:bold;
+                                                                                      }
+
+                                                                                      .btn-outline{
+                                                                                        background:transparent;
+                                                                                          border:1px solid #fff;
+                                                                                            color:white;
+                                                                                              margin-left:10px;
+                                                                                              }
+
+                                                                                              /* PRODUTOS */
+                                                                                              .products{
+                                                                                                padding:50px 20px;
+                                                                                                }
+
+                                                                                                .products h2{
+                                                                                                  font-family:'Bebas Neue';
+                                                                                                    font-size:40px;
+                                                                                                      margin-bottom:30px;
+                                                                                                      }
+
+                                                                                                      .grid{
+                                                                                                        display:grid;
+                                                                                                          grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+                                                                                                            gap:20px;
+                                                                                                            }
+
+                                                                                                            .card{
+                                                                                                              background:#1a1a1a;
+                                                                                                                padding:15px;
+                                                                                                                  border-radius:10px;
+                                                                                                                    text-align:center;
+                                                                                                                    }
+
+                                                                                                                    .img{
+                                                                                                                      height:220px;
+                                                                                                                        border-radius:8px;
+                                                                                                                          overflow:hidden;
+                                                                                                                            margin-bottom:10px;
+                                                                                                                            }
+
+                                                                                                                            .img img{
+                                                                                                                              width:100%;
+                                                                                                                                height:100%;
+                                                                                                                                  object-fit:cover;
+                                                                                                                                  }
+
+                                                                                                                                  .price{
+                                                                                                                                    color:#C9A24D;
+                                                                                                                                      margin:10px 0;
+                                                                                                                                      }
+
+                                                                                                                                      .card button{
+                                                                                                                                        background:black;
+                                                                                                                                          color:white;
+                                                                                                                                            border:1px solid #C9A24D;
+                                                                                                                                              width:100%;
+                                                                                                                                              }
+
+/* FRASE */
+                                                                                                                                              .quote{
+                                                                                                                                                padding:40px;
+                                                                                                                                                  text-align:center;
+                                                                                                                                                    font-style:italic;
+                                                                                                                                                      opacity:.9;
+                                                                                                                                                      }
+
+                                                                                                                                                      /* PAGAMENTOS */
+                                                                                                                                                      .payments{
+                                                                                                                                                        padding:30px;
+                                                                                                                                                          background:#111;
+                                                                                                                                                            text-align:center;
+                                                                                                                                                            }
+
+                                                                                                                                                            .payments h2{
+                                                                                                                                                              font-family:'Bebas Neue';
+                                                                                                                                                                margin-bottom:15px;
+                                                                                                                                                                }
+
+                                                                                                                                                                /* FOOTER */
+                                                                                                                                                                footer{
+                                                                                                                                                                  padding:20px;
+                                                                                                                                                                    text-align:center;
+                                                                                                                                                                      border-top:1px solid #222;
+                                                                                                                                                                        font-size:13px;
+                                                                                                                                                                          opacity:.7;
+                                                                                                                                                                          }
+
+                                                                                                                                                                          /* RESPONSIVO */
+                                                                                                                                                                          @media(max-width:600px){
+                                                                                                                                                                            .hero h1{font-size:42px;}
+                                                                                                                                                                              nav{display:none;}
+                                                                                                                                                                              }
+                                                                                                                                                                              </style>
+                                                                                                                                                                              </head>
+
+                                                                                                                                                                              <body>
+
+                                                                                                                                                                              <header>
+                                                                                                                                                                                <div class="logo">twenty’s looks</div>
+                                                                                                                                                                                  <nav>
+                                                                                                                                                                                      <a href="#">Início</a>
+                                                                                                                                                                                          <a href="#">Loja</a>
+                                                                                                                                                                                              <a href="#">Novidades</a>
+                                                                                                                                                                                                  <a href="#">Contacto</a>
+                                                                                                                                                                                                    </nav>
+                                                                                                                                                                                                      <div class="cart">🛒</div>
+                                                                                                                                                                                                      </header>
+
+                                                                                                                                                                                                      <section class="hero">
+                                                                                                                                                                                                        <h1>Estilo é identidade.<br>twenty’s looks.</h1>
+                                                                                                                                                                                                          <p>Streetwear com presença e atitude.</p>
+                                                                                                                                                                                                            <div class="actions">
+                                                                                                                                                                                                                <button class="btn-gold">Comprar agora</button>
+                                                                                                                                                                                                                    <button class="btn-outline">Ver coleção</button>
+                                                                                                                                                                                                                      </div>
+                                                                                                                                                                                                                      </section>
+
+                                                                                                                                                                                                                      <section class="products">
+                                                                                                                                                                                                                        <h2>Produtos</h2>
+
+                                                                                                                                                                                                                          <div class="grid">
+                                                                                                                                                                                                                              <div class="card">
+                                                                                                                                                                                                                                    <div class="img">
+                                                                                                                                                                                                                                            <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf">
+                                                                                                                                                                                                                                                  </div>
+                                                                                                                                                                                                                                                        <h3>Hoodie TL Black</h3>
+                                                                                                                                                                                                                                                              <p class="price">15.000 Kz</p>
+                                                                                                                                                                                                                                                                    <button onclick="adicionar('Hoodie TL Black',15000)">Adicionar</button>
+                                                                                                                                                                                                                                                                        </div>
+
+                                                                                                                                                                                                                                                                            <div class="card">
+                                                                                                                                                                                                                                                                                  <div class="img">
+                                                                                                                                                                                                                                                                                          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+                                                                                                                                                                                                                                                                                                </div>
+                                                                                                                                                                                                                                                                                                      <h3>T-shirt TL Street</h3>
+                                                                                                                                                                                                                                                                                                            <p class="price">8.000 Kz</p>
+                                                                                                                                                                                                                                                                                                                  <button onclick="adicionar('T-shirt TL Street',8000)">Adicionar</button>
+                                                                                                                                                                                                                                                                                                                      </div>
+
+                                                                                                                                                                                                                                                                                                                          <div class="card">
+                                                                                                                                                                                                                                                                                                                                <div class="img">
+                                                                                                                                                                                                                                                                                                                                        <img src="https://images.unsplash.com/photo-1585386959984-a41552231693">
+                                                                                                                                                                                                                                                                                                                                              </div>
+                                                                                                                                                                                                                                                                                                                                                    <h3>Cap TL Premium</h3>
+                                                                                                                                                                                                                                                                                                                                                          <p class="price">6.500 Kz</p>
+                                                                                                                                                                                                                                                                                                                                                                <button onclick="adicionar('Cap TL Premium',6500)">Adicionar</button>
+                                                                                                                                                                                                                                                                                                                                                                    </div>
+                                                                                                                                                                                                                                                                                                                                                                      </div>
+
+                                                                                                                                                                                                                                                                                                                                                                        <br>
+                                                                                                                                                                                                                                                                                                                                                                          <button class="btn-gold" onclick="finalizar()">Finalizar compra no WhatsApp</button>
+                                                                                                                                                                                                                                                                                                                                                                          </section>
+
+                                                                                                                                                                                                                                                                                                                                                                          <section class="quote">
+                                                                                                                                                                                                                                                                                                                                                                            “Quem veste twenty’s looks não precisa provar nada.”
+                                                                                                                                                                                                                                                                                                                                                                            </section>
+
+                                                                                                                                                                                                                                                                                                                                                                            <section class="payments">
+                                                                                                                                                                                                                                                                                                                                                                              <h2>Métodos de Pagamento</h2>
+                                                                                                                                                                                                                                                                                                                                                                                <p>✔️ Transferência Bancária</p>
+                                                                                                                                                                                                                                                                                                                                                                                  <p>✔️ Referência Multicaixa</p>
+                                                                                                                                                                                                                                                                                                                                                                                    <p>✔️ Pagamento na entrega (Luanda)</p>
+                                                                                                                                                                                                                                                                                                                                                                                    </section>
+
+                                                                                                                                                                                                                                                                                                                                                                                    <footer>
+                                                                                                                                                                                                                                                                                                                                                                                      © 2025 twenty’s looks — Todos os direitos reservados
+                                                                                                                                                                                                                                                                                                                                                                                      </footer>
+
+                                                                                                                                                                                                                                                                                                                                                                                      <script>
+                                                                                                                                                                                                                                                                                                                                                                                      let carrinho = [];
+
+                                                                                                                                                                                                                                                                                                                                                                                      function adicionar(nome, preco){
+                                                                                                                                                                                                                                                                                                                                                                                        carrinho.push({nome,preco});
+                                                                                                                                                                                                                                                                                                                                                                                          alert(nome + " adicionado ao carrinho 🛒");
+                                                                                                                                                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                                                                                                                                                          function total(){
+                                                                                                                                                                                                                                                                                                                                                                                            return carrinho.reduce((soma,item)=>soma+item.preco,0);
+                                                                                                                                                                                                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                                                                                                                                                                                                            function finalizar(){
+                                                                                                                                                                                                                                                                                                                                                                                              if(carrinho.length===0){
+                                                                                                                                                                                                                                                                                                                                                                                                  alert("Carrinho vazio 😅");
+                                                                                                                                                                                                                                                                                                                                                                                                      return;
+                                                                                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                                                                                          let msg = "🛍️ Pedido - twenty’s looks:%0A";
+                                                                                                                                                                                                                                                                                                                                                                                                            carrinho.forEach(p=>{
+                                                                                                                                                                                                                                                                                                                                                                                                                msg += `- ${p.nome} | ${p.preco} Kz%0A`;
+                                                                                                                                                                                                                                                                                                                                                                                                                  });
+                                                                                                                                                                                                                                                                                                                                                                                                                    msg += `%0A💰 Total: ${total()} Kz`;
+
+                                                                                                                                                                                                                                                                                                                                                                                                                      window.open(
+                                                                                                                                                                                                                                                                                                                                                                                                                          "https://wa.me/244921474499?text="+msas
+                                                                                                                                                                                                                                                                                                                                                                                                                              "_blank"
+                                                                                                                                                                                                                                                                                                                                                                                                                                );
+                                                                                                                                                                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                                                                                                                                                                                </script>
+                                                                                                                                                                                                                                                                                                                                                                                                                                </body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                </html>
